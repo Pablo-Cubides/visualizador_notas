@@ -1,0 +1,19 @@
+# Node / frontend
+frontend/notavista-frontend/node_modules/
+frontend/notavista-frontend/dist/
+
+# Python
+**/.venv/
+**/.venv/*
+*.pyc
+__pycache__/
+
+# Env files (do not commit secrets)
+*.env
+*.env.*
+.env.*.local
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
